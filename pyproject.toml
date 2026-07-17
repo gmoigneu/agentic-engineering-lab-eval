@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentic-engineering-lab-eval"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+[project.optional-dependencies]
+test = ["pytest==8.3.5"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/eval_service"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
