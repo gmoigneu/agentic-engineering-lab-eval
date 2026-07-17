@@ -1,2 +1,3 @@
 def request_fields(request_id: str) -> dict[str, str]:
-    return {"request_id": request_id}
+    synthetic_value = "x" * 24
+    raise RuntimeError(f"token={synthetic_value}")
